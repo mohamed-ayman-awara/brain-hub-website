@@ -1,0 +1,29 @@
+{
+    "title": "Brain Hub",
+    "home": "Home",
+    "projects": "Projects",
+    "blogs": "Blogs",
+    "why": "Why Brain Hub",
+    "about_us": "About Us",
+    "aboutTxt": "We believe that programming is the language of the future, and through our specialized courses, we seek to prepare a generation of creatives and programmers capable of solving problems and developing technical innovations! 🔥",
+    "contact_us": "Contact Us",
+    "welcome": "Welcome To",
+    "subTitle": "Brain Hub Academy",
+    "heroText": "We help young people explore the world of programming and robotics through fun and interactive educational courses! Join us now and start your journey of learning programming in an easy and fun way 🎯💡",
+    "who_us": "Who we are",
+    "who_us_description": "Brain Hub is more than just an educational platform, we are an interactive community that aims to empower children and teens (6 - 18 years old) to acquire programming and technology skills in a fun and easy way.",
+    "Mission": "Our Mission",
+    "Vision": "Our Vision",
+    "VisionTxt": "To be the leading platform for teaching programming to children and teenagers in the Arab world, and enabling them to build a bright digital future.",
+    "MissionTxt": "Providing a fun and interactive learning environment that makes learning programming easy and accessible to everyone, with a focus on practical skills and real-world applications.",
+    "whyChooseUs": {
+        "title": "Why Choose Us?",
+        "interactiveCourses": "Interactive courses designed specifically for kids and teens.",
+        "continuousSupport": "Ongoing support from professional instructors.",
+        "practicalProjects": "Hands-on projects to enhance understanding and practical application.",
+        "certificate": "Certificate upon course completion.",
+        "startJourney": "Start Your Journey Now!"
+    },
+    "courses": "Our Courses",
+    "courseTxt" : "Start your journey with us and learn the basics of programming from scratch to professionalism through 4 interesting courses suitable for all ages!"
+}

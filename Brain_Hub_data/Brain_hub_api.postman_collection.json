@@ -1,0 +1,357 @@
+{
+	"info": {
+		"_postman_id": "5ba1c5be-8006-448a-a750-78499913d9c4",
+		"name": "Brain_hub_api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "38052600"
+	},
+	"item": [
+		{
+			"name": "Contact",
+			"item": [
+				{
+					"name": "Send Email",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "Mahmoud",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "mahmoud@example.com",
+									"type": "text"
+								},
+								{
+									"key": "subject",
+									"value": "طلب دعم",
+									"type": "text"
+								},
+								{
+									"key": "phone",
+									"value": "01093380501",
+									"type": "text"
+								},
+								{
+									"key": "message",
+									"value": "أحتاج إلى مساعدة بخصوص حسابي.",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://brainhub.com/api/contact/send",
+							"protocol": "http",
+							"host": [
+								"brainhub",
+								"com"
+							],
+							"path": [
+								"api",
+								"contact",
+								"send"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Send Email Example",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "name",
+											"value": "Mahmoud",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "mahmoud@example.com",
+											"type": "text"
+										},
+										{
+											"key": "subject",
+											"value": "طلب دعم",
+											"type": "text"
+										},
+										{
+											"key": "phone",
+											"value": "01093380501",
+											"type": "text"
+										},
+										{
+											"key": "message",
+											"value": "أحتاج إلى مساعدة بخصوص حسابي.",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "http://brainhub.com/api/contact/send",
+									"protocol": "http",
+									"host": [
+										"brainhub",
+										"com"
+									],
+									"path": [
+										"api",
+										"contact",
+										"send"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Date",
+									"value": "Thu, 13 Feb 2025 19:31:18 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/8.2.12"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5, max=100"
+								},
+								{
+									"key": "Connection",
+									"value": "Keep-Alive"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"success\": true,\n    \"message\": \"تم إرسال رسالتك بنجاح!\"\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Courses",
+			"item": [
+				{
+					"name": "Show course",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://brainhub.com/api/courses/learn-programming-using-scratch",
+							"protocol": "http",
+							"host": [
+								"brainhub",
+								"com"
+							],
+							"path": [
+								"api",
+								"courses",
+								"learn-programming-using-scratch"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Get Course Example",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "http://brainhub.com/api/courses/learn-programming-using-scratch",
+									"protocol": "http",
+									"host": [
+										"brainhub",
+										"com"
+									],
+									"path": [
+										"api",
+										"courses",
+										"learn-programming-using-scratch"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Date",
+									"value": "Tue, 11 Feb 2025 22:24:34 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/8.2.12"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5, max=100"
+								},
+								{
+									"key": "Connection",
+									"value": "Keep-Alive"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"success\": true,\n    \"message\": \"data retrieved successfully\",\n    \"data\": {\n        \"id\": 23,\n        \"title\": \"تعلم البرمجة باستخدام Scratch\",\n        \"slug\": \"learn-programming-using-scratch\",\n        \"description\": \"دورة ممتعة لتعليم الأطفال والمبتدئين أساسيات البرمجة من خلال بيئة Scratch التفاعلية.\",\n        \"min_age\": 6,\n        \"max_age\": 14,\n        \"price\": \"99.00\",\n        \"duration\": \"4 أسابيع\",\n        \"image\": \"courses/E0htH5aSWOtFqcPBLJNB8ol3Lrfg2gR06gMqc2hA.jpg\",\n        \"seo_title\": \"تعلم البرمجة باستخدام Scratch\",\n        \"seo_description\": \"دورة ممتعة لتعليم الأطفال والمبتدئين أساسيات البرمجة من خلال بيئة Scratch التفاعلية.\",\n        \"keywords\": \"Scratch, برمجة الأطفال, تعلم البرمجة, تفاعل, تصميم الألعاب\",\n        \"og_title\": \"تعلم البرمجة باستخدام Scratch\",\n        \"og_description\": \"دورة ممتعة لتعليم الأطفال والمبتدئين أساسيات البرمجة من خلال بيئة Scratch التفاعلية.\",\n        \"og_image\": \"courses/E0htH5aSWOtFqcPBLJNB8ol3Lrfg2gR06gMqc2hA.jpg\",\n        \"twitter_title\": \"تعلم البرمجة باستخدام Scratch\",\n        \"twitter_description\": \"دورة ممتعة لتعليم الأطفال والمبتدئين أساسيات البرمجة من خلال بيئة Scratch التفاعلية.\",\n        \"twitter_image\": \"courses/E0htH5aSWOtFqcPBLJNB8ol3Lrfg2gR06gMqc2hA.jpg\",\n        \"google_ads_headline\": \"تعلم البرمجة باستخدام Scratch\",\n        \"google_ads_description\": \"دورة ممتعة لتعليم الأطفال والمبتدئين أساسيات البرمجة من خلال بيئة Scratch التفاعلية.\",\n        \"google_ads_keywords\": \"Scratch, برمجة الأطفال, تعلم البرمجة, تفاعل, تصميم الألعاب\",\n        \"landing_page_url\": \"http://brainhub.com/courses/learn-programming-using-scratch\",\n        \"conversion_tracking_id\": null,\n        \"created_at\": \"2025-02-11T22:07:48.000000Z\",\n        \"updated_at\": \"2025-02-11T22:16:28.000000Z\"\n    }\n}"
+						}
+					]
+				},
+				{
+					"name": "Get All Courses",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://brainhub.com/api/courses",
+							"protocol": "http",
+							"host": [
+								"brainhub",
+								"com"
+							],
+							"path": [
+								"api",
+								"courses"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Get All Courses Example",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "http://brainhub.com/api/courses",
+									"protocol": "http",
+									"host": [
+										"brainhub",
+										"com"
+									],
+									"path": [
+										"api",
+										"courses"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Date",
+									"value": "Tue, 11 Feb 2025 22:25:52 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/8.2.12"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5, max=100"
+								},
+								{
+									"key": "Connection",
+									"value": "Keep-Alive"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"success\": true,\n    \"message\": \"data retrieved successfully\",\n    \"count\": 4,\n    \"data\": [\n        {\n            \"id\": 23,\n            \"title\": \"تعلم البرمجة باستخدام Scratch\",\n            \"slug\": \"learn-programming-using-scratch\",\n            \"description\": \"دورة ممتعة لتعليم الأطفال والمبتدئين أساسيات البرمجة من خلال بيئة Scratch التفاعلية.\",\n            \"min_age\": 6,\n            \"max_age\": 14,\n            \"price\": \"99.00\",\n            \"duration\": \"4 أسابيع\",\n            \"image\": \"courses/E0htH5aSWOtFqcPBLJNB8ol3Lrfg2gR06gMqc2hA.jpg\",\n            \"seo_title\": \"تعلم البرمجة باستخدام Scratch\",\n            \"seo_description\": \"دورة ممتعة لتعليم الأطفال والمبتدئين أساسيات البرمجة من خلال بيئة Scratch التفاعلية.\",\n            \"keywords\": \"Scratch, برمجة الأطفال, تعلم البرمجة, تفاعل, تصميم الألعاب\",\n            \"og_title\": \"تعلم البرمجة باستخدام Scratch\",\n            \"og_description\": \"دورة ممتعة لتعليم الأطفال والمبتدئين أساسيات البرمجة من خلال بيئة Scratch التفاعلية.\",\n            \"og_image\": \"courses/E0htH5aSWOtFqcPBLJNB8ol3Lrfg2gR06gMqc2hA.jpg\",\n            \"twitter_title\": \"تعلم البرمجة باستخدام Scratch\",\n            \"twitter_description\": \"دورة ممتعة لتعليم الأطفال والمبتدئين أساسيات البرمجة من خلال بيئة Scratch التفاعلية.\",\n            \"twitter_image\": \"courses/E0htH5aSWOtFqcPBLJNB8ol3Lrfg2gR06gMqc2hA.jpg\",\n            \"google_ads_headline\": \"تعلم البرمجة باستخدام Scratch\",\n            \"google_ads_description\": \"دورة ممتعة لتعليم الأطفال والمبتدئين أساسيات البرمجة من خلال بيئة Scratch التفاعلية.\",\n            \"google_ads_keywords\": \"Scratch, برمجة الأطفال, تعلم البرمجة, تفاعل, تصميم الألعاب\",\n            \"landing_page_url\": \"http://brainhub.com/courses/learn-programming-using-scratch\",\n            \"conversion_tracking_id\": null,\n            \"created_at\": \"2025-02-11T22:07:48.000000Z\",\n            \"updated_at\": \"2025-02-11T22:16:28.000000Z\"\n        },\n        {\n            \"id\": 24,\n            \"title\": \"تعلم Python من الصفر حتى الاحتراف\",\n            \"slug\": \"learn-python-from-scratch-to-professionalism\",\n            \"description\": \"دورة شاملة لتعلم البرمجة بلغة Python، بدءًا من الأساسيات وحتى بناء مشاريع متقدمة.\",\n            \"min_age\": 10,\n            \"max_age\": 40,\n            \"price\": \"199.99\",\n            \"duration\": \"8 أسابيع\",\n            \"image\": \"courses/2uozqi26ojK33Ylaefaj061FN1jScCEuaMeTbbai.jpg\",\n            \"seo_title\": \"تعلم Python من الصفر حتى الاحتراف\",\n            \"seo_description\": \"دورة شاملة لتعلم البرمجة بلغة Python، بدءًا من الأساسيات وحتى بناء مشاريع متقدمة.\",\n            \"keywords\": \"Python, تعلم البرمجة, تطوير البرمجيات, مشاريع برمجية\",\n            \"og_title\": \"تعلم Python من الصفر حتى الاحتراف\",\n            \"og_description\": \"دورة شاملة لتعلم البرمجة بلغة Python، بدءًا من الأساسيات وحتى بناء مشاريع متقدمة.\",\n            \"og_image\": \"courses/2uozqi26ojK33Ylaefaj061FN1jScCEuaMeTbbai.jpg\",\n            \"twitter_title\": \"تعلم Python من الصفر حتى الاحتراف\",\n            \"twitter_description\": \"دورة شاملة لتعلم البرمجة بلغة Python، بدءًا من الأساسيات وحتى بناء مشاريع متقدمة.\",\n            \"twitter_image\": \"courses/2uozqi26ojK33Ylaefaj061FN1jScCEuaMeTbbai.jpg\",\n            \"google_ads_headline\": \"تعلم Python من الصفر حتى الاحتراف\",\n            \"google_ads_description\": \"دورة شاملة لتعلم البرمجة بلغة Python، بدءًا من الأساسيات وحتى بناء مشاريع متقدمة.\",\n            \"google_ads_keywords\": \"Python, تعلم البرمجة, تطوير البرمجيات, مشاريع برمجية\",\n            \"landing_page_url\": \"http://brainhub.com/courses/learn-python-from-scratch-to-professionalism\",\n            \"conversion_tracking_id\": null,\n            \"created_at\": \"2025-02-11T22:18:12.000000Z\",\n            \"updated_at\": \"2025-02-11T22:18:12.000000Z\"\n        },\n        {\n            \"id\": 25,\n            \"title\": \"تصميم مواقع الويب باستخدام HTML و CSS\",\n            \"slug\": \"website-design-using-html-and-css\",\n            \"description\": \"دورة عملية تشرح كيفية إنشاء مواقع ويب احترافية باستخدام HTML و CSS من الصفر.\",\n            \"min_age\": 12,\n            \"max_age\": 45,\n            \"price\": \"149.00\",\n            \"duration\": \"6 أسابيع\",\n            \"image\": \"courses/cNxvcZuyCmbYrxDpLdcIzemG25wt2sQwCQfUYtn4.jpg\",\n            \"seo_title\": \"تصميم مواقع الويب باستخدام HTML و CSS\",\n            \"seo_description\": \"دورة عملية تشرح كيفية إنشاء مواقع ويب احترافية باستخدام HTML و CSS من الصفر.\",\n            \"keywords\": \"HTML, CSS, تصميم الويب, تطوير الواجهات, UI/UX\",\n            \"og_title\": \"تصميم مواقع الويب باستخدام HTML و CSS\",\n            \"og_description\": \"دورة عملية تشرح كيفية إنشاء مواقع ويب احترافية باستخدام HTML و CSS من الصفر.\",\n            \"og_image\": \"courses/cNxvcZuyCmbYrxDpLdcIzemG25wt2sQwCQfUYtn4.jpg\",\n            \"twitter_title\": \"تصميم مواقع الويب باستخدام HTML و CSS\",\n            \"twitter_description\": \"دورة عملية تشرح كيفية إنشاء مواقع ويب احترافية باستخدام HTML و CSS من الصفر.\",\n            \"twitter_image\": \"courses/cNxvcZuyCmbYrxDpLdcIzemG25wt2sQwCQfUYtn4.jpg\",\n            \"google_ads_headline\": \"تصميم مواقع الويب باستخدام HTML و CSS\",\n            \"google_ads_description\": \"دورة عملية تشرح كيفية إنشاء مواقع ويب احترافية باستخدام HTML و CSS من الصفر.\",\n            \"google_ads_keywords\": \"HTML, CSS, تصميم الويب, تطوير الواجهات, UI/UX\",\n            \"landing_page_url\": \"http://brainhub.com/courses/website-design-using-html-and-css\",\n            \"conversion_tracking_id\": null,\n            \"created_at\": \"2025-02-11T22:19:32.000000Z\",\n            \"updated_at\": \"2025-02-11T22:19:32.000000Z\"\n        },\n        {\n            \"id\": 26,\n            \"title\": \"تعلم أساسيات الروبوتات وبرمجتها\",\n            \"slug\": \"learn-the-basics-and-programming-of-robots\",\n            \"description\": \"دورة تعليمية تهدف إلى تعريف الطلاب بأساسيات الروبوتات وكيفية برمجتها باستخدام Arduino و Raspberry Pi.\",\n            \"min_age\": 14,\n            \"max_age\": 35,\n            \"price\": \"299.00\",\n            \"duration\": \"10 أسابيع\",\n            \"image\": \"courses/THgtZJpfIQEpfvklqAnEHbbJxStWHAfBykAV4E3u.jpg\",\n            \"seo_title\": \"تعلم أساسيات الروبوتات وبرمجتها\",\n            \"seo_description\": \"دورة تعليمية تهدف إلى تعريف الطلاب بأساسيات الروبوتات وكيفية برمجتها باستخدام Arduino و Raspberry Pi.\",\n            \"keywords\": \"Robotics, Arduino, Raspberry Pi, ميكانيكا, برمجة الروبوتات\",\n            \"og_title\": \"تعلم أساسيات الروبوتات وبرمجتها\",\n            \"og_description\": \"دورة تعليمية تهدف إلى تعريف الطلاب بأساسيات الروبوتات وكيفية برمجتها باستخدام Arduino و Raspberry Pi.\",\n            \"og_image\": \"courses/THgtZJpfIQEpfvklqAnEHbbJxStWHAfBykAV4E3u.jpg\",\n            \"twitter_title\": \"تعلم أساسيات الروبوتات وبرمجتها\",\n            \"twitter_description\": \"دورة تعليمية تهدف إلى تعريف الطلاب بأساسيات الروبوتات وكيفية برمجتها باستخدام Arduino و Raspberry Pi.\",\n            \"twitter_image\": \"courses/THgtZJpfIQEpfvklqAnEHbbJxStWHAfBykAV4E3u.jpg\",\n            \"google_ads_headline\": \"تعلم أساسيات الروبوتات وبرمجتها\",\n            \"google_ads_description\": \"دورة تعليمية تهدف إلى تعريف الطلاب بأساسيات الروبوتات وكيفية برمجتها باستخدام Arduino و Raspberry Pi.\",\n            \"google_ads_keywords\": \"Robotics, Arduino, Raspberry Pi, ميكانيكا, برمجة الروبوتات\",\n            \"landing_page_url\": \"http://brainhub.com/courses/learn-the-basics-and-programming-of-robots\",\n            \"conversion_tracking_id\": null,\n            \"created_at\": \"2025-02-11T22:21:16.000000Z\",\n            \"updated_at\": \"2025-02-11T22:21:16.000000Z\"\n        }\n    ]\n}"
+						}
+					]
+				}
+			]
+		}
+	]
+}
